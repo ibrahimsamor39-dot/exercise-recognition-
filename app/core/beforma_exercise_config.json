@@ -1,0 +1,156 @@
+{
+  "global": {
+    "min_visibility": 0.55,
+    "min_pose_presence": 0.55,
+    "min_class_stability_frames": 8,
+    "history_size": 24,
+    "quality_count_threshold": 70,
+    "unknown_score_threshold": 0.55,
+    "ema_alpha": 0.35,
+    "save_uncertain_sequences": true,
+    "uncertain_dir": "captured_uncertain_sequences",
+    "auto_margin_threshold": 0.12,
+    "guided_min_selected_score": 0.28,
+    "guided_warning_margin": 0.18,
+    "max_sessions": 250,
+    "session_ttl_seconds": 3600,
+    "recommended_mobile_mode": "guided"
+  },
+  "exercises": {
+    "squat": {
+      "display_name": "Squat",
+      "rep_logic": {
+        "down_knee_angle": 105,
+        "up_knee_angle": 155,
+        "min_depth_delta": 0.06,
+        "max_knee_collapse_ratio": 0.85,
+        "max_torso_lean_deg": 45
+      },
+      "tips": [
+        "Go slightly deeper while keeping your back straight.",
+        "Push your knees outward and avoid letting them collapse inward.",
+        "Keep your core tight and balance your weight through the mid-foot."
+      ]
+    },
+    "push_up": {
+      "display_name": "Push-Up",
+      "rep_logic": {
+        "down_elbow_angle": 90,
+        "up_elbow_angle": 155,
+        "max_body_line_error": 0.08,
+        "min_chest_drop": 0.04
+      },
+      "tips": [
+        "Keep your body in one straight line from head to heel.",
+        "Lower your chest enough before pushing back up.",
+        "Keep your elbows at a comfortable angle, not too wide."
+      ]
+    },
+    "bicep_curl": {
+      "display_name": "Bicep Curl",
+      "rep_logic": {
+        "top_elbow_angle": 55,
+        "bottom_elbow_angle": 150,
+        "max_upper_arm_drift": 0.08
+      },
+      "tips": [
+        "Keep your upper arm pinned to your side throughout.",
+        "Do not use momentum from your back or shoulder.",
+        "Complete the full range of motion on every rep."
+      ]
+    },
+    "shoulder_press": {
+      "display_name": "Shoulder Press",
+      "rep_logic": {
+        "bottom_elbow_angle": 95,
+        "top_elbow_angle": 160,
+        "min_wrist_above_shoulder": 0.02,
+        "max_spine_lean_deg": 25
+      },
+      "tips": [
+        "Avoid excessive lower-back arch — brace your core.",
+        "Press the weight directly overhead in a stable path.",
+        "Fully extend your arms without locking your elbows hard."
+      ]
+    },
+    "jumping_jack": {
+      "display_name": "Jumping Jack",
+      "rep_logic": {
+        "feet_apart_ratio": 1.6,
+        "feet_together_ratio": 1.1,
+        "hands_overhead_margin": 0.03
+      },
+      "tips": [
+        "Open your feet wider at the top of the movement.",
+        "Raise both hands clearly above your head.",
+        "Keep a steady rhythm rather than rushing unevenly."
+      ]
+    },
+    "lateral_raise": {
+      "display_name": "Lateral Raise",
+      "rep_logic": {
+        "top_wrist_to_shoulder_margin": 0.05,
+        "bottom_arm_down_margin": 0.1,
+        "max_torso_sway": 0.06
+      },
+      "tips": [
+        "Raise your arms only to shoulder height — no higher.",
+        "Minimize torso sway and use an appropriate weight.",
+        "Maintain a slight bend in the elbow throughout the movement."
+      ]
+    },
+    "plank": {
+      "display_name": "Plank",
+      "rep_logic": {
+        "max_body_line_error": 0.07,
+        "max_hip_sag_ratio": 0.1,
+        "max_hip_pike_ratio": 0.08,
+        "min_hold_seconds": 5
+      },
+      "tips": [
+        "Align your body in one straight line from head to heels.",
+        "Squeeze your glutes and keep your hips from sagging or piking.",
+        "Look at the floor to keep your neck in a neutral position."
+      ]
+    },
+    "lunges": {
+      "display_name": "Lunges",
+      "rep_logic": {
+        "down_front_knee_angle": 100,
+        "up_knee_angle": 160,
+        "max_torso_lean_deg": 20
+      },
+      "tips": [
+        "Lower your back knee toward the floor without touching it.",
+        "Keep your front knee directly above your ankle.",
+        "Stay upright — avoid leaning forward at the torso."
+      ]
+    },
+    "sit_up": {
+      "display_name": "Sit-Up",
+      "rep_logic": {
+        "up_hip_angle": 70,
+        "down_hip_angle": 140,
+        "max_neck_strain_deg": 40
+      },
+      "tips": [
+        "Curl your torso up smoothly using your core, not your neck.",
+        "Lower yourself all the way down before the next rep.",
+        "Keep your feet flat on the floor or lightly anchored."
+      ]
+    },
+    "tricep_dip": {
+      "display_name": "Tricep Dip",
+      "rep_logic": {
+        "down_elbow_angle": 90,
+        "up_elbow_angle": 155,
+        "max_shoulder_forward_lean": 0.12
+      },
+      "tips": [
+        "Lower yourself until your elbows reach 90 degrees.",
+        "Push straight back up without swinging your body.",
+        "Keep your shoulders back — avoid rounding forward."
+      ]
+    }
+  }
+}
